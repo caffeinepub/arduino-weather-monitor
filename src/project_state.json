@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "IoT weather and health monitoring website that displays temperature, humidity, and heart rate data from Arduino input with location-based functionality and separate control buttons",
+  "architectural_notes": [
+    "Arduino data integration via serial/HTTP endpoint",
+    "Client-side location detection using Geolocation API",
+    "Real-time data display with auto-refresh",
+    "Static website deployment (e.g., Netlify, Vercel)",
+    "Heart rate sensor integration template with code input placeholder"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Vibrant, colorful abstract gradient background suitable for a tech dashboard hero section (hero-gradient.dim_1920x600.png)\n- Colorful weather-themed icon illustration with sun, clouds, and rain elements (weather-icon.dim_256x256.png)\n- Colorful heart rate monitoring illustration with pulse wave and medical theme (heartrate-icon.dim_256x256.png)\n- Abstract colorful technology pattern suitable for card backgrounds or section dividers (tech-pattern.dim_800x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-display-real-time-temperature-reading-on-the-main-interface",
+      "title": "Display real-time temperature reading on the main interface",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-real-time-humidity-reading-on-the-main-interface",
+      "title": "Display real-time humidity reading on the main interface",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-separate-interactive-buttons-to-toggle-or-control-temperature-display-visibility-or-mode",
+      "title": "Add separate interactive buttons to toggle or control temperature display visibility or mode",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-separate-interactive-buttons-to-toggle-or-control-humidity-display-visibility-or-mode",
+      "title": "Add separate interactive buttons to toggle or control humidity display visibility or mode",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-current-location-name-or-coordinates-on-the-interface",
+      "title": "Display the current location name or coordinates on the interface",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-modern-tech-focused-visual-theme-with-clean-data-visualization-suitable-for-an-iot-monitoring-dashboard-using-a-color-palette-that-emphasizes-readability-and-clarity-with-distinctive-typography-and-layout-patterns",
+      "title": "Implement a modern, tech-focused visual theme with clean data visualization suitable for an IoT monitoring dashboard, using a color palette that emphasizes readability and clarity with distinctive typography and layout patterns",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-simplify-the-overall-layout-by-reducing-visual-complexity-remove-decorative-elements-minimize-color-variations-and-use-a-cleaner-grid-structure-with-more-whitespace-between-components",
+      "title": "Simplify the overall layout by reducing visual complexity: remove decorative elements, minimize color variations, and use a cleaner grid structure with more whitespace between components",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-streamline-the-sensor-display-cards-temperaturedisplay-and-humiditydisplay-by-using-a-more-minimal-card-design-with-simplified-typography-removing-or-reducing-progress-bars-and-visual-indicators-to-essential-information-only",
+      "title": "Streamline the sensor display cards (TemperatureDisplay and HumidityDisplay) by using a more minimal card design with simplified typography, removing or reducing progress bars and visual indicators to essential information only",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-simplify-the-header-and-footer-sections-by-reducing-content-using-plain-text-styling-and-removing-complex-visual-treatments",
+      "title": "Simplify the header and footer sections by reducing content, using plain text styling, and removing complex visual treatments",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-color-scheme-in-frontend-index-css-and-frontend-tailwind-config-js-to-use-a-neutral-minimalist-palette-with-high-contrast-for-readability-e-g-simple-grayscale-or-monochrome-with-one-accent-color",
+      "title": "Update the color scheme in frontend/index.css and frontend/tailwind.config.js to use a neutral, minimalist palette with high contrast for readability (e.g., simple grayscale or monochrome with one accent color)",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-simplify-interactive-controls-toggle-buttons-edit-buttons-to-use-basic-button-styling-with-clear-labels-and-minimal-visual-effects",
+      "title": "Simplify interactive controls (toggle buttons, edit buttons) to use basic button styling with clear labels and minimal visual effects",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-heartratedisplay-component-in-frontend-src-components-heartratedisplay-tsx-that-displays-real-time-heart-rate-data-bpm-with-a-show-hide-toggle-button-following-the-same-minimal-card-design-pattern-as-temperaturedisplay-and-humiditydisplay-components",
+      "title": "Create a HeartRateDisplay component in frontend/src/components/HeartRateDisplay.tsx that displays real-time heart rate data (BPM) with a show/hide toggle button, following the same minimal card design pattern as TemperatureDisplay and HumidityDisplay components",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-arduinocodetemplate-component-in-frontend-src-components-arduinocodetemplate-tsx-that-displays-a-pre-formatted-arduino-code-template-with-a-clearly-marked-blank-space-where-users-can-paste-their-custom-sensor-reading-code-specifically-designed-for-heart-rate-sensor-integration",
+      "title": "Create an ArduinoCodeTemplate component in frontend/src/components/ArduinoCodeTemplate.tsx that displays a pre-formatted Arduino code template with a clearly marked blank space where users can paste their custom sensor reading code, specifically designed for heart rate sensor integration",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-heartratedisplay-component-to-the-sensor-grid-in-frontend-src-app-tsx-alongside-the-existing-temperaturedisplay-and-humiditydisplay-components-maintaining-the-clean-grid-layout",
+      "title": "Add the HeartRateDisplay component to the sensor grid in frontend/src/App.tsx alongside the existing TemperatureDisplay and HumidityDisplay components, maintaining the clean grid layout",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-dedicated-section-in-frontend-src-app-tsx-to-display-the-arduinocodetemplate-component-below-the-sensor-grid-with-a-clear-heading-like-arduino-integration-template-to-help-users-understand-how-to-connect-their-hardware",
+      "title": "Add a dedicated section in frontend/src/App.tsx to display the ArduinoCodeTemplate component below the sensor grid, with a clear heading like 'Arduino Integration Template' to help users understand how to connect their hardware",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-frontend-src-hooks-usequeries-ts-to-fetch-heart-rate-data-from-the-backend-by-implementing-a-query-function-that-retrieves-the-latest-sensor-readings-including-the-heartrate-field-ensuring-the-heartratedisplay-component-receives-real-data",
+      "title": "Update frontend/src/hooks/useQueries.ts to fetch heart rate data from the backend by implementing a query function that retrieves the latest sensor readings including the heartRate field, ensuring the HeartRateDisplay component receives real data",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-colorful-background-images-and-visual-design-elements-throughout-the-application-to-create-an-attractive-vibrant-user-interface-that-enhances-visual-appeal-while-maintaining-readability",
+      "title": "Add colorful background images and visual design elements throughout the application to create an attractive, vibrant user interface that enhances visual appeal while maintaining readability",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-color-scheme-in-frontend-index-css-and-frontend-tailwind-config-js-to-incorporate-vibrant-colorful-accent-colors-while-maintaining-the-existing-grayscale-base-for-readability",
+      "title": "Update the color scheme in frontend/index.css and frontend/tailwind.config.js to incorporate vibrant, colorful accent colors while maintaining the existing grayscale base for readability",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-sensor-display-cards-temperaturedisplay-humiditydisplay-heartratedisplay-with-colorful-visual-treatments-including-gradient-backgrounds-colored-icons-or-accent-borders-that-make-each-card-visually-distinctive-and-engaging",
+      "title": "Enhance the sensor display cards (TemperatureDisplay, HumidityDisplay, HeartRateDisplay) with colorful visual treatments including gradient backgrounds, colored icons, or accent borders that make each card visually distinctive and engaging",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display temperature and humidity from Arduino input",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add separate buttons to control temperature and humidity display",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Integrate current location detection and display",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Host, publish, and deploy the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create backend endpoints to receive and store temperature and humidity sensor data from Arduino device",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Redesign website with simple UI/UX",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add heart rate monitoring template with Arduino input support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add heart rate sensor reading storage to backend/main.mo by extending the SensorReading type to include an optional heartRate field (Nat) and update the addReading function to accept and store heart rate data alongside temperature and humidity",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add colorful images and attractive design elements to improve visual appeal",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Arduino Weather Monitor",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

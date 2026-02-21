@@ -1,0 +1,86 @@
+{
+  "kind": "build_request",
+  "title": "Add colorful images and attractive visual design elements",
+  "projectName": "Arduino Weather Monitor",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "text": "Add colorful background images and visual design elements throughout the application to create an attractive, vibrant user interface that enhances visual appeal while maintaining readability",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "give me with a some colourfull image and designs so that it must be attractive and reluctant"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Colorful background images or hero images are integrated into the main interface",
+        "Visual design elements complement the IoT monitoring dashboard theme",
+        "Design maintains high contrast and readability for sensor data displays",
+        "Generated images are stored in frontend/public/assets/generated and referenced in components"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Update the color scheme in frontend/index.css and frontend/tailwind.config.js to incorporate vibrant, colorful accent colors while maintaining the existing grayscale base for readability",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "give me with a some colourfull image and designs so that it must be attractive"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette includes vibrant accent colors (not limited to blue/purple)",
+        "Base grayscale structure is preserved for readability",
+        "Color system uses OKLCH format consistent with existing implementation",
+        "Both light and dark mode themes support the new colorful palette"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Enhance the sensor display cards (TemperatureDisplay, HumidityDisplay, HeartRateDisplay) with colorful visual treatments including gradient backgrounds, colored icons, or accent borders that make each card visually distinctive and engaging",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "give me with a some colourfull image and designs so that it must be attractive"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each sensor card has a unique colorful visual identity",
+        "Visual enhancements do not compromise data readability",
+        "Design maintains consistency across all three sensor cards",
+        "Colorful elements work in both light and dark modes"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change the backend schema or SensorData type structure",
+    "Preserve existing functionality of all sensor display components",
+    "Maintain the current grid layout structure in frontend/src/App.tsx",
+    "Do not modify read-only paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Changing the core IoT monitoring functionality",
+    "Modifying the Arduino code template structure",
+    "Altering the backend data storage mechanisms",
+    "Implementing new sensor types or data fields"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Vibrant, colorful abstract gradient background suitable for a tech dashboard hero section (hero-gradient.dim_1920x600.png)",
+      "Colorful weather-themed icon illustration with sun, clouds, and rain elements (weather-icon.dim_256x256.png)",
+      "Colorful heart rate monitoring illustration with pulse wave and medical theme (heartrate-icon.dim_256x256.png)",
+      "Abstract colorful technology pattern suitable for card backgrounds or section dividers (tech-pattern.dim_800x400.png)"
+    ],
+    "edits": []
+  }
+}

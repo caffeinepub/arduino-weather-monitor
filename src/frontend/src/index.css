@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        --background: 0.98 0 0;
+        --foreground: 0.20 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.20 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0 0;
+        --primary: 0.35 0 0;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.92 0 0;
+        --secondary-foreground: 0.20 0 0;
+        --muted: 0.94 0 0;
+        --muted-foreground: 0.55 0 0;
+        --accent: 0.40 0 0;
+        --accent-foreground: 0.98 0 0;
+        --destructive: 0.50 0.15 25;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.88 0 0;
+        --input: 0.88 0 0;
+        --ring: 0.35 0 0;
+        
+        /* Vibrant accent colors */
+        --accent-orange: 0.70 0.18 45;
+        --accent-orange-foreground: 0.98 0 0;
+        --accent-green: 0.65 0.16 150;
+        --accent-green-foreground: 0.98 0 0;
+        --accent-pink: 0.68 0.20 350;
+        --accent-pink-foreground: 0.98 0 0;
+        --accent-cyan: 0.72 0.14 210;
+        --accent-cyan-foreground: 0.98 0 0;
+        --accent-purple: 0.65 0.18 290;
+        --accent-purple-foreground: 0.98 0 0;
+        --accent-yellow: 0.80 0.16 90;
+        --accent-yellow-foreground: 0.20 0 0;
+        
+        /* Gradient stops */
+        --gradient-start: 0.75 0.20 280;
+        --gradient-mid: 0.70 0.18 320;
+        --gradient-end: 0.68 0.22 350;
+        
+        --chart-1: 0.70 0.18 45;
+        --chart-2: 0.72 0.14 210;
+        --chart-3: 0.68 0.20 350;
+        --chart-4: 0.65 0.16 150;
+        --chart-5: 0.65 0.18 290;
+        --sidebar: 0.98 0 0;
+        --sidebar-foreground: 0.20 0 0;
+        --sidebar-primary: 0.35 0 0;
+        --sidebar-primary-foreground: 0.98 0 0;
+        --sidebar-accent: 0.92 0 0;
+        --sidebar-accent-foreground: 0.20 0 0;
+        --sidebar-border: 0.88 0 0;
+        --sidebar-ring: 0.35 0 0;
+    }
+
+    .dark {
+        --background: 0.15 0 0;
+        --foreground: 0.92 0 0;
+        --card: 0.18 0 0;
+        --card-foreground: 0.92 0 0;
+        --popover: 0.20 0 0;
+        --popover-foreground: 0.92 0 0;
+        --primary: 0.75 0 0;
+        --primary-foreground: 0.15 0 0;
+        --secondary: 0.25 0 0;
+        --secondary-foreground: 0.92 0 0;
+        --muted: 0.25 0 0;
+        --muted-foreground: 0.60 0 0;
+        --accent: 0.30 0 0;
+        --accent-foreground: 0.92 0 0;
+        --destructive: 0.55 0.15 25;
+        --destructive-foreground: 0.92 0 0;
+        --border: 0.30 0 0;
+        --input: 0.30 0 0;
+        --ring: 0.75 0 0;
+        
+        /* Vibrant accent colors - dark mode */
+        --accent-orange: 0.75 0.20 45;
+        --accent-orange-foreground: 0.15 0 0;
+        --accent-green: 0.70 0.18 150;
+        --accent-green-foreground: 0.15 0 0;
+        --accent-pink: 0.72 0.22 350;
+        --accent-pink-foreground: 0.15 0 0;
+        --accent-cyan: 0.75 0.16 210;
+        --accent-cyan-foreground: 0.15 0 0;
+        --accent-purple: 0.70 0.20 290;
+        --accent-purple-foreground: 0.15 0 0;
+        --accent-yellow: 0.85 0.18 90;
+        --accent-yellow-foreground: 0.15 0 0;
+        
+        /* Gradient stops - dark mode */
+        --gradient-start: 0.55 0.18 280;
+        --gradient-mid: 0.50 0.16 320;
+        --gradient-end: 0.48 0.20 350;
+        
+        --chart-1: 0.75 0.20 45;
+        --chart-2: 0.75 0.16 210;
+        --chart-3: 0.72 0.22 350;
+        --chart-4: 0.70 0.18 150;
+        --chart-5: 0.70 0.20 290;
+        --sidebar: 0.18 0 0;
+        --sidebar-foreground: 0.92 0 0;
+        --sidebar-primary: 0.75 0 0;
+        --sidebar-primary-foreground: 0.92 0 0;
+        --sidebar-accent: 0.25 0 0;
+        --sidebar-accent-foreground: 0.92 0 0;
+        --sidebar-border: 0.30 0 0;
+        --sidebar-ring: 0.75 0 0;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}

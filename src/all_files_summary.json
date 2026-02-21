@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Motoko backend actor that stores sensor readings (temperature, humidity, optional heart rate) from Arduino devices in a Map keyed by caller Principal with timestamps.",
+  "feature_evidence.json": "Feature evidence report documenting three implemented features: colorful background images in App.tsx, vibrant color scheme updates in CSS/Tailwind config, and enhanced sensor display cards with gradients and colored icons.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing colorful UI enhancements including gradient backgrounds, sensor cards with themed colors, location display, React Query hooks, extended color system, and Arduino code template component.",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system defining design tokens for light and dark modes including background, foreground, card, accent, and chart colors with grayscale base.",
+  "frontend/index.html": "HTML entry point for the Arduino Weather Monitor application with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Main React application component featuring a gradient hero section with location display, three-column sensor grid (temperature, humidity, heart rate), decorative tech pattern section, Arduino integration template, and footer with attribution.",
+  "frontend/src/components/ArduinoCodeTemplate.tsx": "Component displaying copyable Arduino C++ code template for ESP8266 with WiFi setup, DHT sensor integration, marked section for custom heart rate sensor code, and HTTP POST functionality to backend.",
+  "frontend/src/components/HeartRateDisplay.tsx": "Heart rate sensor card with pink/purple gradient background, animated heart icon, mock data simulation with real-time updates, show/hide toggle, and decorative background icon.",
+  "frontend/src/components/HumidityDisplay.tsx": "Humidity sensor card with cyan/green gradient background, droplets icon, mock data simulation with real-time updates, show/hide toggle, and decorative background icon with hue rotation.",
+  "frontend/src/components/LocationDisplay.tsx": "React component that displays a location with MapPin icon and provides inline editing functionality with save/cancel actions.",
+  "frontend/src/components/TemperatureDisplay.tsx": "Card component displaying mock temperature data with unit toggle (C/F), visibility toggle, simulated real-time updates, and decorative weather icon background.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that creates and manages an ICP backend actor instance based on Internet Identity authentication state, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context provider and hook for Internet Identity authentication, managing login/logout flow, identity persistence, and authentication status with AuthClient integration.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook prepared for fetching sensor data from backend; currently returns null values as backend query function is not yet implemented.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining color schemes (light/dark modes), vibrant accent colors, gradients, and chart colors using OKLCH color space.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClientProvider and InternetIdentityProvider wrapping the main App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending default theme with custom fonts (Inter, JetBrains Mono), OKLCH-based color system with accent colors, gradients, and various UI component tokens.",
+  "project_state.json": "Project state file tracking an IoT weather and health monitoring website with Arduino integration, displaying temperature, humidity, and heart rate data with location detection. Contains architectural notes, feature list, requirements, and image specifications for a simplified, modern dashboard interface."
+}

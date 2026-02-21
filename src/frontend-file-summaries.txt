@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component with colorful hero section featuring gradient background image, location display, three-column sensor grid with enhanced cards, decorative tech pattern section, Arduino integration template, and footer with attribution.",
+  "frontend/src/components/TemperatureDisplay.tsx": "Temperature sensor card with warm-toned gradient background (orange/yellow), decorative weather icon, thermometer icon, colorful border, and gradient text display maintaining all existing functionality.",
+  "frontend/src/components/HumidityDisplay.tsx": "Humidity sensor card with cool-toned gradient background (cyan/green), decorative weather icon with hue rotation, droplets icon, colorful border, and gradient text display maintaining all existing functionality.",
+  "frontend/src/components/LocationDisplay.tsx": "Location display component updated with white text styling and semi-transparent backgrounds for visibility on the colorful hero gradient background, maintaining inline editing functionality.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for fetching sensor data from backend, prepared with SensorData interface including temperature, humidity, and heartRate fields with 5-second polling interval.",
+  "frontend/src/index.css": "Extended OKLCH color system with vibrant accent colors (orange, green, pink, cyan, purple, yellow) and gradient stops for both light and dark modes, maintaining high contrast ratios.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with Inter and JetBrains Mono fonts, vibrant accent color utilities, and gradient color tokens mapped from the OKLCH color system.",
+  "frontend/src/components/HeartRateDisplay.tsx": "Heart rate sensor card with vibrant gradient background (pink/purple), decorative heart rate icon, animated heart icon, colorful border, and gradient text display maintaining all existing functionality.",
+  "frontend/src/components/ArduinoCodeTemplate.tsx": "Arduino C++ code template component displaying complete WiFi-enabled code with marked blank section for custom heart rate sensor integration, copy-to-clipboard functionality, and setup instructions."
+}
